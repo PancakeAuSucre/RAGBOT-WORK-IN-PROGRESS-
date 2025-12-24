@@ -1,0 +1,46 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Environnements Virtuels ---
+venv/
+env/
+.venv/
+
+# --- Variables d'environnement & Secrets (CRITIQUE) ---
+.env
+.env.local
+
+# --- Bases de données ---
+*.db
+*.sqlite3
+# Ignore tout le dossier data s'il ne contient que des données générées
+data/
+
+# --- Modèles IA & Embeddings (TRÈS IMPORTANT) ---
+# Ignore les gros fichiers binaires de modèles
+*.bin
+*.gguf
+*.pt
+*.pth
+# Si vous voulez ignorer tout le contenu des dossiers de modèles :
+models/
+embeddings/models/
+
+# --- Fichiers Compilés & Build (C/C++ extensions) ---
+# Ignore le dossier de build cmake
+embeddings/build/
+# Fichiers objets et bibliothèques partagées
+*.so
+*.o
+*.a
+*.dylib
+*.dll
+
+# --- Archives / Zip ---
+*.zip
+*.tar.gz
+
+# --- Fichiers Systèmes (OS) ---
+.DS_Store
+Thumbs.db
